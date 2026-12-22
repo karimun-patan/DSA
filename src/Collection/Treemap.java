@@ -9,7 +9,7 @@ public class Treemap {
 
 			public static void main(String[] args) {
 				// TODO Auto-generated method stub
-				HashMap<Integer,String> hm=new HashMap();
+				HashMap<Integer,String> hm=new HashMap<>();
 				hm.put(123,"keerthi");
 				hm.put(473,"suresh");
 				hm.put(123,"ramesh");
